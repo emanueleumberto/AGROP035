@@ -1,3 +1,4 @@
+import java.util.Arrays;
 import java.util.Scanner;
 
 public class Main {
@@ -127,7 +128,7 @@ public class Main {
         // Scanner -> per interagire con l'utente nel terminale
         // Creo un oggetto capace di leggere da terminale valori inseriti da un utente
         Scanner sc = new Scanner(System.in);
-        System.out.println("Digita un valore: ");
+        // System.out.println("Digita un valore: ");
         // int val = sc.nextInt(); // Chiede di inserire un numero intero
         // double val = sc.nextDouble(); // Chiede di inserire un numero decimale
         // boolean val =  sc.nextBoolean(); // Chiede di inserire un valore booleano
@@ -137,9 +138,91 @@ public class Main {
         // leggendo prima nextInt() e poi nextLine(), quest'ultimo restituisce una stringa vuota
         // perché consuma il carattere di a capo rimasto nel buffer.
         // Soluzione: aggiungere una chiamata a nextLine() a vuoto dopo nextInt() oppure utilizzare nextLine().
-        num1 =  Integer.parseInt(sc.nextLine());
-        num2 = Integer.parseInt(sc.nextLine());
-        System.out.println(num1 + num2);
+        // num1 =  Integer.parseInt(sc.nextLine());
+        // num2 = Integer.parseInt(sc.nextLine());
+        // System.out.println(num1 + num2);
+
+
+        System.out.println("Lezione 2 ----------------------------------------------");
+
+        // Variabili -> Camel-case -> Prima lettera minuscola e poi ogni ulteriore parola con l'iniziale maiuscola (variabileIntroJava)
+        // Costanti -> Snake-case -> Tutto maiuscolo e ogni ulteriore parola è collegata da un underscore (INTRO_JAVA)
+
+        // Classi -> Pascal-case -> Prima lettera maiuscola e poi ogni ulteriore parola con l'iniziale maiuscola (IntroJava)
+        // Interfacce -> Pascal-case -> Prima lettera maiuscola e poi ogni ulteriore parola con l'iniziale maiuscola (IntroJava)
+        // Metodi -> Camel-case -> Prima lettera minuscola e poi ogni ulteriore parola con l'iniziale maiuscola (metodoIntroJava)
+        // Package -> Snake-case -> Prima lettera minuscola e poi ogni ulteriore parola è collegata da un underscore (intro_java)
+
+
+        // Classi in Java
+        // Una classe è un raggruppamento concettuale
+        // che definisce le caratteristiche condivise tra tutti gli oggetti della classe
+        // Una classe può contenere attributi o proprietà, metodi e costruttori
+
+        // Attributo    -> [modificatore] tipo nome
+        // Costruttore  -> [modificatore] nomeClasse(...tipoParamentro nomeparametro)
+        // Metodo       -> [modificatore] void|tipoDiRitorno nomeMetodo(...tipoParamentro nomeparametro)
+
+
+        String testo = new String("Sono una stringa");
+//        Test t1 = new Test(); // Istanza o Oggetto
+//        t1.nome = "Test numero 1";
+//        t1.tipo = "Test di sistema";
+//        t1.numero = 255615;
+        Test t1 = new Test("Test numero 1", "Test di sistema", 255615);
+
+//        Test t2 = new Test();
+//        t2.nome = "Test numero 2";
+//        t2.tipo = "Test di logica";
+//        t2.numero = 347963;
+        Test t2 = new Test("Test numero 2", "Test di logica", 347963);
+
+        Test t3 = new Test("Test numero 3", 153694);
+
+//        System.out.println(t1.nome + " | " + t1.tipo + " | " + t1.numero);
+//        System.out.println(t2.nome + " | " + t2.tipo + " | " + t2.numero);
+//        t1.printInfo();
+//        t2.printInfo();
+//        t1.avviaTest();
+//        t2.avviaTest();
+//        t1.printInfo();
+//        t2.printInfo();
+//        t1.stopTest();
+//        t1.printInfo();
+//        t2.printInfo();
+//        t3.printInfo();
+//
+//        String info = t1.getInfo();
+//        System.out.println(info);
+//
+//        t1.poliInfo();
+//        t1.poliInfo("");
+//        t1.poliInfo(0);
+//        t1.poliInfo("", 0);
+//        t1.poliInfo(0, "");
+
+        // Array in Java
+        // Un array è un tipo di dato che aggrega più valori dello stesso tipo nella stessa locazione di memoria
+        // Un array in Java ha una lunghezza fissa, da definire in fase di creazione.
+        // in un array posso accedere a gli elementi interni utilizzando l'indice
+        // in un array memorizziamo i valori dall'indice 0 a n-1
+        // [  0      1      2        3         4    ]
+        // ["uno", "due", "tre", "quattro", "cinque"]
+
+        String nomeStringa = new String("valore stringa");
+        String[] arr = new String[5];
+        arr[0] = "Primo valore";
+        arr[3] = "Secondo valore";
+
+        // System.out.println(arr[3]);
+        System.out.println(Arrays.toString(arr));
+
+        //            0 1 2 3 4
+        int[] nums = {1,2,3,4,5};
+        System.out.println(nums.length);
+        // System.out.println(nums[2]);
+        System.out.println(Arrays.toString(nums));
+
 
     }
 }
