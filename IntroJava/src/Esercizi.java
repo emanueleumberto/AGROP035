@@ -75,12 +75,16 @@ public class Esercizi {
 //                          un costruttore con tre parametri (usando this) e il metodo void printInfo()
 //                          che stampa i tre valori separati da " | ".
 //                          Nel main creare due istanze e chiamare printInfo() su entrambe.
+
+
 //
 //    Stato e metodi con ritorno (intermedio): aggiungere a Libro l'attributo boolean inPrestito = false,
 //                          i metodi presta() e restituisci() che ne modificano il valore e String getInfo()
 //                          che restituisce la descrizione del libro, incluso lo stato.
 //                          Nel main prestare un libro e stampare getInfo() di entrambi, poi restituire il libro e ristampare.
 //
+
+
 //    Costruttori sovraccarichi (intermedio): aggiungere a Libro un secondo costruttore con soli titolo e autore,
 //                          che imposta pagine a 100. Creare un libro con ciascun costruttore
 //                          e stampare le informazioni di entrambi.

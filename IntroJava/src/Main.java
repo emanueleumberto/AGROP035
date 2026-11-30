@@ -223,6 +223,57 @@ public class Main {
         // System.out.println(nums[2]);
         System.out.println(Arrays.toString(nums));
 
+        System.out.println("------------- Soluzione Esercizi -----------------");
+
+        Libro l1 = new Libro("Book1", "Mario Rossi", 136 );
+        Libro l2 = new Libro("Book2", "Giuseppe Verdi", 252 );
+        Libro l3 = new Libro("Book3", "Francesca Neri");
+
+        l1.printInfo();
+        l2.printInfo();
+        l3.printInfo();
+
+        l1.presta();
+
+        System.out.println(l1.getInfo());
+        System.out.println(l2.getInfo());
+
+        l1.restituisci();
+
+        l1.getInfo();
+        l2.getInfo();
+
+        Calc c1 = new Calc();
+
+        c1.somma(2, 3); // "int | int"
+        c1.somma(2.5, 3.5); // "double | double"
+        c1.somma(1, 2, 3); // "int | int | int"
+        c1.somma(2, 3.5); // "double | double"
+        c1.stampa("x", 1); // "String | int"
+        c1.stampa(1, "x"); // "int | String"
+
+        int[] voti = {7, 8, 6, 9, 10};
+        System.out.println("Array voti, valori n: " + voti.length);
+        System.out.println("Primo valore: " + voti[0]);
+        System.out.println("Ultimo valore: " + voti[voti.length-1]);
+        System.out.println("Media: " + (double) (voti[0] + voti[1] + voti[2] + voti[3]+ voti[4])/voti.length);
+
+        System.out.println(Arrays.toString(new String[3]));
+        System.out.println(Arrays.toString(new int[3]));
+
+        // System.out.println("Indice errato: " + voti[5]);
+
+        Libro[] scaffale = new Libro[2];
+        scaffale[0] = l1;
+        scaffale[1] = l2;
+
+        scaffale[1].presta();
+        System.out.println(scaffale[1].getInfo());
+        scaffale[1].restituisci();
+        System.out.println(scaffale[1].getInfo());
+
+        System.out.println("La lunghezza del titolo del primo libro è: " + scaffale[0].titolo.length());
+
 
     }
 }
