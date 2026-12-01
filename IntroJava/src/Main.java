@@ -125,6 +125,40 @@ public class Main {
         int x2 = ++x1;
         System.out.println(x1 + " | " + x2);
 
+        // Operatori Relazionali
+        // Restituiscono sempre un valore booleano (true | false)
+        //  == != > < >= <=
+        int g = 25;
+        int n = 20;
+        System.out.println("25 è uguale a 20: " + (g == n));
+        System.out.println("25 è diverso da 20: " + (g != n));
+        System.out.println("25 è maggiore di 20: " + (g > n));
+        System.out.println("25 è minore di 20: " + (g < n));
+
+        // Operatori Logici
+        // And  -> &&
+        // OR   -> ||
+        // NOT  -> !
+        // XOR  -> ^
+
+        // condizione1 && condizione2 --> true && true --> true
+        // condizione1 && condizione2 --> true && false --> false
+        // condizione1 && condizione2 --> false && true --> false
+        // condizione1 && condizione2 --> false && false --> false
+
+        // condizione1 || condizione2 --> true || true --> true
+        // condizione1 || condizione2 --> true || false --> true
+        // condizione1 || condizione2 --> false || true --> true
+        // condizione1 || condizione2 --> false || false --> false
+
+        // condizione1 ^ condizione2 --> true ^ true --> false
+        // condizione1 ^ condizione2 --> true ^ false --> true
+        // condizione1 ^ condizione2 --> false ^ true --> true
+        // condizione1 ^ condizione2 --> false ^ false --> false
+
+        // !true --> false
+        // !false --> true
+
         // Scanner -> per interagire con l'utente nel terminale
         // Creo un oggetto capace di leggere da terminale valori inseriti da un utente
         Scanner sc = new Scanner(System.in);
@@ -222,6 +256,132 @@ public class Main {
         System.out.println(nums.length);
         // System.out.println(nums[2]);
         System.out.println(Arrays.toString(nums));
+
+        // Algoritmi, strutture di controllo e strutture iterative
+        // IF-ELSE | SWITCH | FOR | WHILE | DO-WHILE
+
+        // IF-ELSE
+        // if(condizione) {blocco di istruzioni}
+        // else if (consdizione) {blocco di istruzioni}
+        // ...
+        // else {blocco di istruzioni}
+
+        int numx = 5;
+        if(numx > 10) {
+            System.out.println("Valore > di 10");
+            if(numx % 2 == 0) {
+                System.out.println("Numero pari");
+            } else {
+                System.out.println("Numero dispari");
+            }
+        } else if(numx == 10) {
+            System.out.println("Valore = a 10");
+        } else if(numx < 0) {
+            System.out.println("Valore errato!!");
+        } else {
+            System.out.println("Valore compreso tra 0 e 9");
+        }
+        System.out.println("Fine controllo");
+
+        // SWITCH
+        // switch (espressione)
+        // case n: blocco di istruzioni; break;
+        // ....
+        // case n: blocco di istruzioni; break;
+        // default: blocco di istruzioni; break;
+
+        System.out.print("Scegli un numero da 1-5: ");
+        int o = 3; // Integer.parseInt(sc.nextLine());
+        switch (o) {
+            case 1: System.out.println("Valore seselzionato: UNO"); break;
+            case 2: System.out.println("Valore seselzionato: DUE"); break;
+            case 3: System.out.println("Valore seselzionato: TRE"); break;
+            case 4: System.out.println("Valore seselzionato: QUATTRO"); break;
+            case 5: System.out.println("Valore seselzionato: CINQUE"); break;
+            default: System.out.println("Valore errato!!");
+        }
+
+        // FOR
+        // Il FOR ripete un blocco di istruzioni fin quando una condizione è vera.
+        // for(inizializzazione; condizione; incremento) { blocco di istruzioni }
+
+        for(int j=0; j<0; j++) {
+            if(j % 2 == 0) {continue;}
+            if(j == 6) {break;}
+            System.out.println(j);
+        }
+
+        // WHILE
+        // Verifica una condizione e ripete un blocco di istruzioni finché quella
+        // condizione risulta vera.
+        // while(condizione) { blocco di istruzioni }
+        int y = 0;
+        while (y<=10) {
+            if(y % 2 == 0) {y++; continue;}
+            if(y == 7) {break;}
+            System.out.println(y);
+            y++;
+        }
+
+        while(true) {
+            System.out.print("Scegli un numero da 1-5 oppure 0 per terminare: ");
+            int scelta = Integer.parseInt(sc.nextLine());
+            if(scelta == 0) {
+                System.out.println("Fine esecuzione ciclo while");
+                break;
+            } else if(scelta > 0 && scelta <= 5) {
+                System.out.println("Il valore inserito è: " + scelta);
+            } else {
+                System.out.println("Il valore " + scelta + " inserito è errato!!");
+            }
+        }
+
+        // DO-WHILE
+        // È una struttura iterativa simile al `while`, ma, a differenza del `while`,
+        // dove la condizione viene inserita prima del blocco di istruzioni,
+        // nel `do while` la condizione la inserisco dopo il blocco di istruzioni.
+        // do { blocco di istruzioni } while (condizione)
+
+        int contador = 0;
+        do {
+            System.out.println("Il valore è: " +  contador);
+            contador++;
+        } while (contador <= 10);
+
+
+        String nome;
+        do {
+            System.out.print("Inserisci il tuo nome: ");
+            nome = sc.nextLine();
+        } while (!nome.equals("Mario"));
+
+        // FOR
+        // Il `for each` in Java mi serve per iterare un array.
+        // for(tipo variabile : array) { blocco di istruzioni }
+
+        int[] arrnum = {5,9,3,6,7,8,1,2};
+
+        System.out.println(Arrays.toString(arrnum));
+
+        for(int j=0; j<arrnum.length; j++) {
+            int ele =  arrnum[j];
+            System.out.println(ele);
+        }
+
+        System.out.println("---------------------");
+
+        int j=0;
+        while (j<arrnum.length) {
+            System.out.println(arrnum[j]);
+            j++;
+        }
+
+        System.out.println("---------------------");
+
+        for (int ele : arrnum) {
+            System.out.println(ele);
+        }
+
 
         System.out.println("------------- Soluzione Esercizi -----------------");
 
