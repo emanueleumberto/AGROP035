@@ -1,3 +1,4 @@
+import java.time.LocalDate;
 import java.util.Arrays;
 import java.util.Scanner;
 
@@ -381,6 +382,26 @@ public class Main {
         for (int ele : arrnum) {
             System.out.println(ele);
         }
+
+        // Oggetto LocalDate
+        // `LocalDate` è una classe che mi permette di gestire le date in Java.
+
+        LocalDate oggi = LocalDate.now();
+        LocalDate data = LocalDate.of(2026,11, 5);
+        System.out.println(oggi);
+        System.out.println(data);
+        System.out.println(oggi.getYear());
+        System.out.println(oggi.getMonth());
+        System.out.println(oggi.getMonthValue());
+        System.out.println(oggi.getDayOfMonth());
+        System.out.println(oggi.getDayOfYear());
+        System.out.println(oggi.getDayOfWeek());
+        System.out.println(oggi.plusDays(7));
+        System.out.println(oggi.minusDays(7));
+        System.out.println(oggi.plusMonths(7));
+        System.out.println(oggi.minusMonths(7));
+        System.out.println(oggi.plusYears(1));
+        System.out.println(oggi.minusYears(1));
 
 
         System.out.println("------------- Soluzione Esercizi -----------------");
