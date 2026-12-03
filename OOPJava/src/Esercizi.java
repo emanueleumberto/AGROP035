@@ -62,4 +62,59 @@ public class Esercizi {
 //            • h) Domanda di comprensione: perché getDataScadenza() calcola la data ogni volta invece di memorizzarla in un attributo?
 //                  Quale vantaggio e quale rischio comporta memorizzarla?
 
+//    Esercizio 4 – Magazzino: Prodotto
+//    Definire l'enum Categoria (ALIMENTARI, ELETTRONICA, ABBIGLIAMENTO, CASA).
+//            • a) Creare la classe Prodotto con attributi private String nome, double prezzo, int quantita, Categoria categoria.
+//                  Scrivere due costruttori: uno con nome, prezzo, categoria (quantità iniziale 0)
+//                  e uno che aggiunge anche la quantita (se negativa, impostare 0).
+//            • b) Aggiungere la costante private static final int SOGLIA_RIORDINO = 5; e il contatore
+//                  private static int prodottiCreati, incrementato dai costruttori,
+//                  con il getter statico getProdottiCreati().
+//            • c) Aggiungere i getter getNome(), getPrezzo(), getQuantita(). Non prevedere setter per quantita.
+//            • d) Scrivere boolean rifornisci(int q), che accetta solo quantità positive, e boolean vendi(int q),
+//                  che richiede q positiva e non superiore alla quantità disponibile;
+//                  entrambi restituiscono l'esito dell'operazione.
+//            • e) Scrivere boolean daRiordinare(), vera se la quantità è inferiore a SOGLIA_RIORDINO,
+//                  e double getValoreMagazzino() (quantità per prezzo).
+//            • f) Scrivere double getPrezzoScontato() con uno switch sulla categoria: sconto del 10% per ELETTRONICA,
+//                  20% per ABBIGLIAMENTO, 5% per ALIMENTARI, nessuno sconto negli altri casi.
+//            • g) Nel main creare un array di cinque prodotti: Pane (ALIMENTARI, 1,50, quantità 40),
+//                  Cuffie (ELETTRONICA, 80,00, 12), Giacca (ABBIGLIAMENTO, 100,00, 6), Lampada (CASA, 25,00, 3),
+//                  Latte (ALIMENTARI, 1,20, 20).
+//                  Eseguire in ordine, stampando ogni esito: vendi(10) sulle Cuffie, vendi(5)
+//                  sulle Cuffie, rifornisci(0) sulla Lampada, rifornisci(4) sulla Giacca, vendi(36) sul Pane.
+//            • h) Con un ciclo for-each calcolare e stampare il valore totale del magazzino,
+//                  l'elenco dei prodotti da riordinare e il prodotto con il prezzo più alto tra quelli
+//                  con quantità maggiore di zero (attenzione al caso in cui la variabile
+//                  del prodotto migliore sia ancora null).
+//                  Stampare infine Prodotto.getProdottiCreati().
+//            • i) Domanda di comprensione: perché non è stato previsto un setter per quantita?
+//                  Quali metodi permettono di modificarla e quali regole applicano?
+//    Esercizio 5 – Hotel: Prenotazione
+//    Definire l'enum TipoCamera (SINGOLA, DOPPIA, SUITE).
+//            • a) Creare la classe Prenotazione con attributi private String cliente, TipoCamera tipo,
+//                  LocalDate dataArrivo, int notti, boolean annullata (inizialmente false).
+//                  Scrivere due costruttori: uno con tutti i dati e uno senza notti (una notte).
+//            • b) Definire la costante private static final double TASSA_SOGGIORNO_NOTTE = 1.50;
+//                  e il contatore private static int prenotazioniEffettuate con il getter statico getPrenotazioniEffettuate().
+//            • c) Scrivere double getPrezzoNotte() con uno switch: 150,00 per SUITE, 90,00 per DOPPIA, 60,00 per SINGOLA.
+//            • d) Scrivere LocalDate getDataPartenza() (arrivo più numero di notti, con plusDays)
+//                  e double getCostoTotale(), pari a notti * (prezzo della notte + tassa di soggiorno).
+//            • e) Scrivere boolean annulla(LocalDate oggi): l'annullamento è consentito solo se
+//                  la prenotazione non è già annullata e mancano almeno 2 giorni all'arrivo
+//                  (suggerimento: oggi.plusDays(2).isAfter(dataArrivo) indica che non è più possibile annullare).
+//                  Se consentito, imposta annullata a true e restituisce true, altrimenti false.
+//            • f) Scrivere boolean sovrappone(Prenotazione altra), che restituisce true solo se nessuna delle
+//                  due prenotazioni è annullata, le camere sono dello stesso tipo e i periodi si intersecano.
+//                  Due periodi si intersecano quando l'arrivo di ciascuno precede la partenza dell'altro (isBefore).
+//            • g) Nel main, con oggi = 03/12/2026, creare un array di quattro prenotazioni:
+//                  Rossi (DOPPIA, arrivo 20/12/2026, 3 notti), Bianchi (DOPPIA, 22/12/2026, 2 notti),
+//                  Verdi (SUITE, 22/12/2026, 2 notti), Neri (SINGOLA, 04/12/2026, una notte, con il costruttore senza notti).
+//                  Stampare per ciascuna cliente, data di partenza e costo totale.
+//            • h) Con due cicli for annidati (la coppia i, j con j > i) stampare tutte le coppie di prenotazioni che si sovrappongono.
+//            • i) Provare annulla(oggi) su Neri, poi due volte su Rossi, poi ripetere il controllo di sovrapposizione
+//                  tra Rossi e Bianchi. Infine calcolare con un for-each l'incasso complessivo delle sole prenotazioni
+//                  non annullate e stampare Prenotazione.getPrenotazioniEffettuate().
+//            • j) Domanda di comprensione: perché il confronto tra i tipi di camera può essere scritto con != e non con equals?
+//                  In quale caso non andrebbe bene lo stesso confronto?
 }
