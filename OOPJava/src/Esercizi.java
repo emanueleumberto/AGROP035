@@ -90,6 +90,7 @@ public class Esercizi {
 //                  Stampare infine Prodotto.getProdottiCreati().
 //            • i) Domanda di comprensione: perché non è stato previsto un setter per quantita?
 //                  Quali metodi permettono di modificarla e quali regole applicano?
+
 //    Esercizio 5 – Hotel: Prenotazione
 //    Definire l'enum TipoCamera (SINGOLA, DOPPIA, SUITE).
 //            • a) Creare la classe Prenotazione con attributi private String cliente, TipoCamera tipo,
