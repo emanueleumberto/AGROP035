@@ -1,0 +1,18 @@
+package TestModificatori;
+
+public class TestMain {
+    public static void main(String[] args) {
+
+        // Incapsulamento
+        // Modificatori di accesso
+        // public | private | protected | package o default
+
+        Test t = new Test("public", "Package", "Protected", "Private");
+        System.out.println("Public: " + t.var1);
+        System.out.println("Package: " + t.var2);
+        System.out.println("Protected: " + t.var3);
+        System.out.println("Private: " );
+
+
+    }
+}
